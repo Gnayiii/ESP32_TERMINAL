@@ -1,0 +1,15 @@
+{
+    "C_Cpp.intelliSenseEngine": "default",
+    "idf.espIdfPathWin": "E:\\ESP32\\ESP-IDF-tools\\Espressif\\frameworks\\esp-idf-v5.5.2",
+    "idf.openOcdConfigs": [
+        "board/esp32s3-builtin.cfg"
+    ],
+    "idf.toolsPathWin": "E:\\ESP32\\ESP-IDF-tools\\Espressif",
+    "files.autoGuessEncoding": true,
+    "idf.portWin": "COM8",
+    "idf.flashType": "UART",
+    "idf.espIdfPath": "/root/esp/v5.4/esp-idf",
+    "idf.toolsPath": "/root/.espressif",
+    "idf.port": "/dev/ttyUSB0",
+    "idf.currentSetup": "E:/ESP32/ESP-IDF-tools/Espressif/frameworks/esp-idf-v5.5.2/"
+}

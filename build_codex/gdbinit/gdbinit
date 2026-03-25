@@ -1,0 +1,2 @@
+source E:/ESP32/esp32s3_system(8)/build_codex/gdbinit/symbols
+source E:/ESP32/esp32s3_system(8)/build_codex/gdbinit/connect
