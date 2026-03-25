@@ -1,0 +1,11 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=E:\ESP32\ESP-IDF-tools\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe -DESP_PLATFORM=1 -DCCACHE_ENABLE=1 E:\ESP32\esp32s3_system(8)
+CMake Warning at E:/ESP32/ESP-IDF-tools/Espressif/frameworks/esp-idf-v5.5.2/tools/cmake/git_submodules.cmake:4 (message):
+  Git executable was not found.  Git submodule checks will not be executed.
+  If you have any build issues at all, start by adding git executable to the
+  PATH and rerun cmake to not see this warning again.
+Call Stack (most recent call first):
+  E:/ESP32/ESP-IDF-tools/Espressif/frameworks/esp-idf-v5.5.2/tools/cmake/idf.cmake:41 (include)
+  E:/ESP32/ESP-IDF-tools/Espressif/frameworks/esp-idf-v5.5.2/tools/cmake/project.cmake:29 (include)
+  CMakeLists.txt:6 (include)
+
+

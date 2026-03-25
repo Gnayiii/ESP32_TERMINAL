@@ -1,0 +1,32 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "IDF Build esp32s3_system",
+			"type": "shell",
+			"command": "E:\\ESP32\\ESP-IDF-tools\\Espressif\\python_env\\idf5.5_py3.11_env\\Scripts\\python.exe E:\\ESP32\\ESP-IDF-tools\\Espressif\\frameworks\\esp-idf-v5.5.2\\tools\\idf_tools.py run-cmd -- python E:\\ESP32\\ESP-IDF-tools\\Espressif\\frameworks\\esp-idf-v5.5.2\\tools\\idf.py -C e:\\ESP32\\esp32s3_system build",
+			"problemMatcher": [
+				"$gcc"
+			],
+			"group": "build"
+		},
+		{
+			"label": "Build esp32s3_system",
+			"type": "shell",
+			"command": "E:\\ESP32\\ESP-IDF-tools\\Espressif\\python_env\\idf5.5_py3.11_env\\Scripts\\python.exe E:\\ESP32\\ESP-IDF-tools\\Espressif\\frameworks\\esp-idf-v5.5.2\\tools\\idf.py -C e:\\ESP32\\esp32s3_system build 2>&1 | Tee-Object -FilePath e:\\ESP32\\esp32s3_system\\build_out.txt",
+			"problemMatcher": [
+				"$gcc"
+			],
+			"group": "build"
+		},
+		{
+			"label": "Build esp32s3_system2",
+			"type": "shell",
+			"command": "$env:PATH = 'E:\\ESP32\\ESP-IDF-tools\\Espressif\\tools\\cmake\\3.30.2\\bin;E:\\ESP32\\ESP-IDF-tools\\Espressif\\tools\\ninja\\1.12.1;E:\\ESP32\\ESP-IDF-tools\\Espressif\\tools\\xtensa-esp-elf\\esp-14.2.0_20241119\\xtensa-esp-elf\\bin;' + $env:PATH; E:\\ESP32\\ESP-IDF-tools\\Espressif\\python_env\\idf5.5_py3.11_env\\Scripts\\python.exe E:\\ESP32\\ESP-IDF-tools\\Espressif\\frameworks\\esp-idf-v5.5.2\\tools\\idf.py -C e:\\ESP32\\esp32s3_system build 2>&1 | Tee-Object e:\\ESP32\\esp32s3_system\\build_out.txt; Write-Host '=== BUILD DONE ==='",
+			"problemMatcher": [
+				"$gcc"
+			],
+			"group": "build"
+		}
+	]
+}
