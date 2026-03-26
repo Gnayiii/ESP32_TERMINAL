@@ -10,18 +10,18 @@ if(NOT EXISTS "E:/ESP32/ESP-IDF-tools/Espressif/frameworks/esp-idf-v5.5.2/compon
   file(MAKE_DIRECTORY "E:/ESP32/ESP-IDF-tools/Espressif/frameworks/esp-idf-v5.5.2/components/bootloader/subproject")
 endif()
 file(MAKE_DIRECTORY
-  "E:/ESP32/esp32s3_system/build/bootloader"
-  "E:/ESP32/esp32s3_system/build/bootloader-prefix"
-  "E:/ESP32/esp32s3_system/build/bootloader-prefix/tmp"
-  "E:/ESP32/esp32s3_system/build/bootloader-prefix/src/bootloader-stamp"
-  "E:/ESP32/esp32s3_system/build/bootloader-prefix/src"
-  "E:/ESP32/esp32s3_system/build/bootloader-prefix/src/bootloader-stamp"
+  "E:/ESP32/esp32s3_system_release/build/bootloader"
+  "E:/ESP32/esp32s3_system_release/build/bootloader-prefix"
+  "E:/ESP32/esp32s3_system_release/build/bootloader-prefix/tmp"
+  "E:/ESP32/esp32s3_system_release/build/bootloader-prefix/src/bootloader-stamp"
+  "E:/ESP32/esp32s3_system_release/build/bootloader-prefix/src"
+  "E:/ESP32/esp32s3_system_release/build/bootloader-prefix/src/bootloader-stamp"
 )
 
 set(configSubDirs )
 foreach(subDir IN LISTS configSubDirs)
-    file(MAKE_DIRECTORY "E:/ESP32/esp32s3_system/build/bootloader-prefix/src/bootloader-stamp/${subDir}")
+    file(MAKE_DIRECTORY "E:/ESP32/esp32s3_system_release/build/bootloader-prefix/src/bootloader-stamp/${subDir}")
 endforeach()
 if(cfgdir)
-  file(MAKE_DIRECTORY "E:/ESP32/esp32s3_system/build/bootloader-prefix/src/bootloader-stamp${cfgdir}") # cfgdir has leading slash
+  file(MAKE_DIRECTORY "E:/ESP32/esp32s3_system_release/build/bootloader-prefix/src/bootloader-stamp${cfgdir}") # cfgdir has leading slash
 endif()

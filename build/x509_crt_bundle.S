@@ -1,4 +1,4 @@
-/* * Data converted from E:/ESP32/esp32s3_system/build/esp-idf/mbedtls/x509_crt_bundle
+/* * Data converted from E:/ESP32/esp32s3_system_release/build/esp-idf/mbedtls/x509_crt_bundle
  */
 .data
 #if !defined (__APPLE__) && !defined (__linux__)

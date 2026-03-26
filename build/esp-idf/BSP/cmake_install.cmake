@@ -1,4 +1,4 @@
-# Install script for directory: E:/ESP32/esp32s3_system/components/BSP
+# Install script for directory: E:/ESP32/esp32s3_system_release/components/BSP
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)

@@ -1,4 +1,4 @@
-# Install script for directory: E:/ESP32/esp32s3_system/main
+# Install script for directory: E:/ESP32/esp32s3_system_release/main
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)

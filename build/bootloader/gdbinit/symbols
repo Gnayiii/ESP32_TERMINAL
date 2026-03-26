@@ -17,4 +17,4 @@ set confirm off
 set confirm on
 
 # Load application symbols
-file E:/ESP32/esp32s3_system/build/bootloader/bootloader.elf
+file E:/ESP32/esp32s3_system_release/build/bootloader/bootloader.elf

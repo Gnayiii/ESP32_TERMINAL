@@ -13,8 +13,8 @@ end
 
 # Load bootloader symbols
 set confirm off
-    add-symbol-file E:/ESP32/esp32s3_system/build/bootloader/bootloader.elf
+    add-symbol-file E:/ESP32/esp32s3_system_release/build/bootloader/bootloader.elf
 set confirm on
 
 # Load application symbols
-file E:/ESP32/esp32s3_system/build/esp32s3_system.elf
+file E:/ESP32/esp32s3_system_release/build/esp32s3_system.elf

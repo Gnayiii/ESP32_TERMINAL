@@ -1,4 +1,4 @@
-# Install script for directory: E:/ESP32/esp32s3_system/managed_components/espressif__esp_websocket_client
+# Install script for directory: E:/ESP32/esp32s3_system_release/managed_components/espressif__esp_websocket_client
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)

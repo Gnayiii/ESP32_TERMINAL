@@ -39,6 +39,6 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("E:/ESP32/esp32s3_system/build/esp-idf/mbedtls/mbedtls/cmake_install.cmake")
+  include("E:/ESP32/esp32s3_system_release/build/esp-idf/mbedtls/mbedtls/cmake_install.cmake")
 endif()
 
